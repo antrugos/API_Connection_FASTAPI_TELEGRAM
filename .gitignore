@@ -1,0 +1,16 @@
+# Ignorar entorno virtual
+venv/
+.env
+__pycache__/
+*.pyc
+
+# Archivos de configuración sensibles
+*.env
+.env.*
+
+# Archivos de datos
+*.npy
+*.json
+
+# Archivos del sistema
+.DS_Store
